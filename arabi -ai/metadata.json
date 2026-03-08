@@ -1,0 +1,7 @@
+{
+  "name": "Arabi AI",
+  "description": "منصة أتمتة ذكية باللغة العربية تدعم تكاملات يوتيوب، إنستغرام، وخدمات جوجل مع ذكاء اصطناعي متقدم.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
